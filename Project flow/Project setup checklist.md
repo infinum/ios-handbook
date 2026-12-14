@@ -156,7 +156,7 @@ Schemes are there to define different environments in our case. Each target shou
 
 Ideally, a project should have a single or multiple targets, depending on the use case (the app itself, app extensions, etc.) which are then described by the mentioned schemes and configurations.
 
-To set things up and read more about it, check out the [Custom xcconfigs chapter](https://infinum.com/handbook/books/ios/project-flow/custom-xcconfigs).
+To set things up and read more about it, check out the [Custom xcconfigs chapter](/ios/project-flow/custom-xcconfigs).
 
 ## 14. Get some provisioning profiles
 
@@ -174,7 +174,7 @@ To set one up, check the CI chapter in the handbook.
 
 Time to get to work. Happy coding!
 
-# 2. The cookbook abridged
+## 2. The cookbook abridged
 
 1. Create a new XCode project
 2. Create a new repository on GitHub
